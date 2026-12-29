@@ -265,7 +265,7 @@ The application will open in your default browser.
 
 ## Live Demo
 
-**Streamlit App:** [Add deployed Streamlit application URL here]
+**Streamlit App:** https://fakenewsdetectionsys.streamlit.app
 
 ## GitHub Repository
 
